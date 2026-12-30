@@ -1,0 +1,1250 @@
+{
+  "generated_at": "2026-12-30T18:14:26.593856+00:00",
+  "model": {
+    "host": "http://127.0.0.1:11434",
+    "model": "llama3.2",
+    "available_models": [
+      "llama3.2:latest"
+    ]
+  },
+  "total_questions": 24,
+  "answerable_questions": 18,
+  "unanswerable_questions": 6,
+  "answerable_correct": 18,
+  "unanswerable_correct": 6,
+  "overall_correct": 24,
+  "page_hits": 18,
+  "rows": [
+    {
+      "id": "q01",
+      "question": "What was Northwind Analytics Q3 2026 revenue?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "Q3 2026 revenue was $18.4 million.\n\nThis information is found in Excerpt 1, page 1, under the section \"Revenue highlights\".",
+      "retrieval_score": 0.5063,
+      "retrieved_files": [
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "18.4"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.5063,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.2918,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 2,
+          "score": 0.2113,
+          "excerpt": "Operating results\nQ3 2026 operating expenses were $12.7 million.\nQ3 2026 net income was $3.2 million.\nCash and cash equivalents on September 30, 2026 were $27.6 million.\nCustomers\nThe largest customer in Q3 2026 was Harbor Freight Cooperative, which accounted for 11\npercent of quarterly revenue.\nNo other customer accounted for more than 7 percent of quarterly revenue.\nDividend\nThe board approved a cash dividend of $0.18 per share.\nThe dividend is payable on November 14, 2026 to shareholders of record on October 31,\n2026."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 3,
+          "score": 0.0728,
+          "excerpt": "Outlook\nManagement issued Q4 2026 revenue guidance of $19.0 million to $19.6 million.\nThe company expects Insight Cloud renewals to remain the main growth driver.\nAudit\nThe independent auditor is Lang and Birch LLP.\nThis summary is an internal fictional briefing prepared for DocuQuery AI demonstrations.\nIt is not an official filing and does not describe a real company."
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "Who is the chief financial officer of Northwind Analytics?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The chief financial officer of Northwind Analytics is Daniel Okonkwo. (Page 1 of the file northwind_q3_2026_financial_summary.pdf)",
+      "retrieval_score": 0.4966,
+      "retrieved_files": [
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "meridian_clinic_billing_policy.pdf",
+        "helios_warehouse_safety_handbook.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "Daniel Okonkwo"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.4966,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.0715,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 2,
+          "score": 0.0634,
+          "excerpt": "Appointments and bills\nThe missed appointment fee is $35.\nThe fee is waived when the patient gives at least 24 hours of notice.\nPatients may request an itemized bill, which is provided within 10 business days.\nFinancial assistance\nFinancial assistance is available when household income is below 250 percent of the\nfederal poverty level.\nRecords requests cost $0.25 per page after the first 25 pages."
+        },
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 1,
+          "score": 0.0267,
+          "excerpt": "Helios Logistics\nWarehouse Safety Handbook\nEffective date: March 1, 2026\nFacility: Building C, 90 Dockside Road, Newark, NJ\nSafety officer: Marisol Vega\nPurpose\nThis handbook sets daily safety rules for warehouse associates, contractors, and\nvisitors at the Newark facility.\nRequired equipment\nAll floor staff must wear steel-toe boots and a high-visibility vest.\nGloves are required in cold storage.\nCold storage is maintained between -18 C and -22 C."
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "What Q4 2026 revenue guidance did Northwind Analytics issue?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "Management issued Q4 2026 revenue guidance of $19.0 million to $19.6 million.\n\nThis information can be found in Excerpt 2, page 3.",
+      "retrieval_score": 0.2859,
+      "retrieved_files": [
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        1,
+        2
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "19.0",
+        "19.6"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.2859,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 3,
+          "score": 0.2272,
+          "excerpt": "Outlook\nManagement issued Q4 2026 revenue guidance of $19.0 million to $19.6 million.\nThe company expects Insight Cloud renewals to remain the main growth driver.\nAudit\nThe independent auditor is Lang and Birch LLP.\nThis summary is an internal fictional briefing prepared for DocuQuery AI demonstrations.\nIt is not an official filing and does not describe a real company."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.1794,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 2,
+          "score": 0.0762,
+          "excerpt": "Operating results\nQ3 2026 operating expenses were $12.7 million.\nQ3 2026 net income was $3.2 million.\nCash and cash equivalents on September 30, 2026 were $27.6 million.\nCustomers\nThe largest customer in Q3 2026 was Harbor Freight Cooperative, which accounted for 11\npercent of quarterly revenue.\nNo other customer accounted for more than 7 percent of quarterly revenue.\nDividend\nThe board approved a cash dividend of $0.18 per share.\nThe dividend is payable on November 14, 2026 to shareholders of record on October 31,\n2026."
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "question": "What cash dividend did the Northwind Analytics board approve?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The Northwind Analytics board approved a cash dividend of $0.18 per share. (Page 2 of the file northwind_q3_2026_financial_summary.pdf)",
+      "retrieval_score": 0.2531,
+      "retrieved_files": [
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "cedar_pine_store_operations_manual.pdf"
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "0.18"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 2,
+          "score": 0.2531,
+          "excerpt": "Operating results\nQ3 2026 operating expenses were $12.7 million.\nQ3 2026 net income was $3.2 million.\nCash and cash equivalents on September 30, 2026 were $27.6 million.\nCustomers\nThe largest customer in Q3 2026 was Harbor Freight Cooperative, which accounted for 11\npercent of quarterly revenue.\nNo other customer accounted for more than 7 percent of quarterly revenue.\nDividend\nThe board approved a cash dividend of $0.18 per share.\nThe dividend is payable on November 14, 2026 to shareholders of record on October 31,\n2026."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.1788,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.0758,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        },
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 2,
+          "score": 0.0673,
+          "excerpt": "Staff and cash handling\nEmployees receive a 30 percent discount after 90 days of employment.\nA cash drop is required when a drawer exceeds $400.\nInventory is counted on the last Sunday of each month.\nLoyalty program\nThe loyalty program is called Pine Circle.\nMembers earn 1 point per $1 spent.\nRedemption rate: 100 points equals $5.\nThis manual is a fictional demonstration document for DocuQuery AI."
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "How many people did Northwind Analytics employ at the end of Q3 2026?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "Northwind Analytics employed 214 people at the end of Q3 2026. (Page 1 of the financial summary document)",
+      "retrieval_score": 0.3657,
+      "retrieved_files": [
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "helios_warehouse_safety_handbook.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "214"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.3657,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.2439,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 2,
+          "score": 0.1643,
+          "excerpt": "Operating results\nQ3 2026 operating expenses were $12.7 million.\nQ3 2026 net income was $3.2 million.\nCash and cash equivalents on September 30, 2026 were $27.6 million.\nCustomers\nThe largest customer in Q3 2026 was Harbor Freight Cooperative, which accounted for 11\npercent of quarterly revenue.\nNo other customer accounted for more than 7 percent of quarterly revenue.\nDividend\nThe board approved a cash dividend of $0.18 per share.\nThe dividend is payable on November 14, 2026 to shareholders of record on October 31,\n2026."
+        },
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 2,
+          "score": 0.0421,
+          "excerpt": "Equipment and stacking\nForklift certification must be renewed every 24 months.\nThe maximum pallet stack height is 1.8 meters.\nDamaged pallets must be removed from service before the end of the shift.\nIncident reporting\nAny injury, spill, or near miss must be reported to the shift supervisor within 30\nminutes.\nThe lost-time injury target for 2026 is zero.\nFirst aid\nFirst aid kits are located at Aisles 3, 9, and 14."
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "Where is the Helios Logistics warehouse facility located?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The Helios Logistics warehouse facility is located at Building C, 90 Dockside Road, Newark, NJ. (Page 1 of the helios_warehouse_safety_handbook.pdf)",
+      "retrieval_score": 0.2603,
+      "retrieved_files": [
+        "helios_warehouse_safety_handbook.pdf",
+        "helios_warehouse_safety_handbook.pdf",
+        "helios_warehouse_safety_handbook.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        1
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "90 Dockside Road",
+        "Newark"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 1,
+          "score": 0.2603,
+          "excerpt": "Helios Logistics\nWarehouse Safety Handbook\nEffective date: March 1, 2026\nFacility: Building C, 90 Dockside Road, Newark, NJ\nSafety officer: Marisol Vega\nPurpose\nThis handbook sets daily safety rules for warehouse associates, contractors, and\nvisitors at the Newark facility.\nRequired equipment\nAll floor staff must wear steel-toe boots and a high-visibility vest.\nGloves are required in cold storage.\nCold storage is maintained between -18 C and -22 C."
+        },
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 2,
+          "score": 0.0437,
+          "excerpt": "Equipment and stacking\nForklift certification must be renewed every 24 months.\nThe maximum pallet stack height is 1.8 meters.\nDamaged pallets must be removed from service before the end of the shift.\nIncident reporting\nAny injury, spill, or near miss must be reported to the shift supervisor within 30\nminutes.\nThe lost-time injury target for 2026 is zero.\nFirst aid\nFirst aid kits are located at Aisles 3, 9, and 14."
+        },
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 3,
+          "score": 0.0372,
+          "excerpt": "Visitors and overtime\nVisitors must sign in at reception and wear a yellow badge while on the warehouse floor.\nOvertime requires written approval from the operations manager before 4:00 p.m.\nEmergency assembly\nThe emergency assembly point is the north parking lot at Gate 4.\nThis handbook is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.0229,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "question": "How often must forklift certification be renewed at Helios Logistics?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "Forklift certification at Helios Logistics must be renewed every 24 months. (Page 2 of the helios_warehouse_safety_handbook.pdf)",
+      "retrieval_score": 0.1998,
+      "retrieved_files": [
+        "helios_warehouse_safety_handbook.pdf",
+        "helios_warehouse_safety_handbook.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "24"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 2,
+          "score": 0.1998,
+          "excerpt": "Equipment and stacking\nForklift certification must be renewed every 24 months.\nThe maximum pallet stack height is 1.8 meters.\nDamaged pallets must be removed from service before the end of the shift.\nIncident reporting\nAny injury, spill, or near miss must be reported to the shift supervisor within 30\nminutes.\nThe lost-time injury target for 2026 is zero.\nFirst aid\nFirst aid kits are located at Aisles 3, 9, and 14."
+        },
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 1,
+          "score": 0.087,
+          "excerpt": "Helios Logistics\nWarehouse Safety Handbook\nEffective date: March 1, 2026\nFacility: Building C, 90 Dockside Road, Newark, NJ\nSafety officer: Marisol Vega\nPurpose\nThis handbook sets daily safety rules for warehouse associates, contractors, and\nvisitors at the Newark facility.\nRequired equipment\nAll floor staff must wear steel-toe boots and a high-visibility vest.\nGloves are required in cold storage.\nCold storage is maintained between -18 C and -22 C."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.021,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.0178,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "question": "What is the maximum pallet stack height at Helios Logistics?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The sentence that answers the question is:\n\n\"The maximum pallet stack height is 1.8 meters.\"\n\nThis is found in Excerpt 1, page 2 of the Helios Logistics warehouse safety handbook.",
+      "retrieval_score": 0.2431,
+      "retrieved_files": [
+        "helios_warehouse_safety_handbook.pdf",
+        "helios_warehouse_safety_handbook.pdf",
+        "atlas_ar7_inspection_drone_spec.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "1.8"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 2,
+          "score": 0.2431,
+          "excerpt": "Equipment and stacking\nForklift certification must be renewed every 24 months.\nThe maximum pallet stack height is 1.8 meters.\nDamaged pallets must be removed from service before the end of the shift.\nIncident reporting\nAny injury, spill, or near miss must be reported to the shift supervisor within 30\nminutes.\nThe lost-time injury target for 2026 is zero.\nFirst aid\nFirst aid kits are located at Aisles 3, 9, and 14."
+        },
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 1,
+          "score": 0.0784,
+          "excerpt": "Helios Logistics\nWarehouse Safety Handbook\nEffective date: March 1, 2026\nFacility: Building C, 90 Dockside Road, Newark, NJ\nSafety officer: Marisol Vega\nPurpose\nThis handbook sets daily safety rules for warehouse associates, contractors, and\nvisitors at the Newark facility.\nRequired equipment\nAll floor staff must wear steel-toe boots and a high-visibility vest.\nGloves are required in cold storage.\nCold storage is maintained between -18 C and -22 C."
+        },
+        {
+          "document_id": "a4346505ddbd",
+          "filename": "atlas_ar7_inspection_drone_spec.pdf",
+          "page_number": 1,
+          "score": 0.0565,
+          "excerpt": "Atlas Robotics\nAR-7 Inspection Drone Specification\nManufacturer location: Austin, TX\nDocument date: May 4, 2026\nAirframe and flight\nFlight time: 42 minutes\nMaximum range: 8.5 km\nWeight: 2.4 kg\nIngress protection: IP54\nMaximum wind resistance: 12 m/s\nObstacle avoidance: 6-direction\nEnvironment\nOperating temperature: -10 C to 45 C"
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.0189,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "Who is the safety officer at the Helios Logistics Newark facility?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "Marisol Vega is the safety officer at the Helios Logistics Newark facility. (Page 1 of the helios_warehouse_safety_handbook.pdf)",
+      "retrieval_score": 0.395,
+      "retrieved_files": [
+        "helios_warehouse_safety_handbook.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        1
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "Marisol Vega"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 1,
+          "score": 0.395,
+          "excerpt": "Helios Logistics\nWarehouse Safety Handbook\nEffective date: March 1, 2026\nFacility: Building C, 90 Dockside Road, Newark, NJ\nSafety officer: Marisol Vega\nPurpose\nThis handbook sets daily safety rules for warehouse associates, contractors, and\nvisitors at the Newark facility.\nRequired equipment\nAll floor staff must wear steel-toe boots and a high-visibility vest.\nGloves are required in cold storage.\nCold storage is maintained between -18 C and -22 C."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.0958,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.017,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "What is the missed appointment fee at Meridian Community Clinic?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The missed appointment fee at Meridian Community Clinic is $35. (Page 2 of the meridian_clinic_billing_policy.pdf)",
+      "retrieval_score": 0.211,
+      "retrieved_files": [
+        "meridian_clinic_billing_policy.pdf",
+        "meridian_clinic_billing_policy.pdf",
+        "meridian_clinic_billing_policy.pdf"
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        3
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "35"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 2,
+          "score": 0.211,
+          "excerpt": "Appointments and bills\nThe missed appointment fee is $35.\nThe fee is waived when the patient gives at least 24 hours of notice.\nPatients may request an itemized bill, which is provided within 10 business days.\nFinancial assistance\nFinancial assistance is available when household income is below 250 percent of the\nfederal poverty level.\nRecords requests cost $0.25 per page after the first 25 pages."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 1,
+          "score": 0.1854,
+          "excerpt": "Meridian Community Clinic\nBilling and Insurance Policy\nClinic address: 215 Willow Avenue, Portland, OR\nBilling director: Hannah Cho\nPolicy date: January 15, 2026\nPayment terms\nPatient balances are due 30 days from the statement date.\nUninsured patients receive a 20 percent discount if the balance is paid within 14 days.\nCopays are collected at check-in.\nAccepted insurance\nThe clinic accepts Cascade Health, Pacific Blue, SummitCare, and Medicare.\nOut-of-state Medicaid is not accepted except for emergency treatment."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 3,
+          "score": 0.0424,
+          "excerpt": "Contact\nThe after-hours nurse line is (503) 555-0148.\nBilling questions can be directed to Hannah Cho through the clinic front desk.\nThis policy is a fictional demonstration document for DocuQuery AI."
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "Which insurers does Meridian Community Clinic accept?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "Meridian Community Clinic accepts Cascade Health, Pacific Blue, SummitCare, and Medicare. (Page 1 of the meridian_clinic_billing_policy.pdf)",
+      "retrieval_score": 0.2414,
+      "retrieved_files": [
+        "meridian_clinic_billing_policy.pdf",
+        "meridian_clinic_billing_policy.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        3
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "Cascade Health",
+        "Pacific Blue",
+        "SummitCare",
+        "Medicare"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 1,
+          "score": 0.2414,
+          "excerpt": "Meridian Community Clinic\nBilling and Insurance Policy\nClinic address: 215 Willow Avenue, Portland, OR\nBilling director: Hannah Cho\nPolicy date: January 15, 2026\nPayment terms\nPatient balances are due 30 days from the statement date.\nUninsured patients receive a 20 percent discount if the balance is paid within 14 days.\nCopays are collected at check-in.\nAccepted insurance\nThe clinic accepts Cascade Health, Pacific Blue, SummitCare, and Medicare.\nOut-of-state Medicaid is not accepted except for emergency treatment."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 3,
+          "score": 0.0552,
+          "excerpt": "Contact\nThe after-hours nurse line is (503) 555-0148.\nBilling questions can be directed to Hannah Cho through the clinic front desk.\nThis policy is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 3,
+          "score": 0.0476,
+          "excerpt": "Outlook\nManagement issued Q4 2026 revenue guidance of $19.0 million to $19.6 million.\nThe company expects Insight Cloud renewals to remain the main growth driver.\nAudit\nThe independent auditor is Lang and Birch LLP.\nThis summary is an internal fictional briefing prepared for DocuQuery AI demonstrations.\nIt is not an official filing and does not describe a real company."
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "What is the after-hours nurse line for Meridian Community Clinic?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The after-hours nurse line for Meridian Community Clinic is (503) 555-0148. (Page 3 of the meridian_clinic_billing_policy.pdf document.)",
+      "retrieval_score": 0.3088,
+      "retrieved_files": [
+        "meridian_clinic_billing_policy.pdf",
+        "meridian_clinic_billing_policy.pdf",
+        "meridian_clinic_billing_policy.pdf",
+        "cedar_pine_store_operations_manual.pdf"
+      ],
+      "retrieved_pages": [
+        3,
+        1,
+        2,
+        1
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "555-0148"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 3,
+          "score": 0.3088,
+          "excerpt": "Contact\nThe after-hours nurse line is (503) 555-0148.\nBilling questions can be directed to Hannah Cho through the clinic front desk.\nThis policy is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 1,
+          "score": 0.1894,
+          "excerpt": "Meridian Community Clinic\nBilling and Insurance Policy\nClinic address: 215 Willow Avenue, Portland, OR\nBilling director: Hannah Cho\nPolicy date: January 15, 2026\nPayment terms\nPatient balances are due 30 days from the statement date.\nUninsured patients receive a 20 percent discount if the balance is paid within 14 days.\nCopays are collected at check-in.\nAccepted insurance\nThe clinic accepts Cascade Health, Pacific Blue, SummitCare, and Medicare.\nOut-of-state Medicaid is not accepted except for emergency treatment."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 2,
+          "score": 0.0213,
+          "excerpt": "Appointments and bills\nThe missed appointment fee is $35.\nThe fee is waived when the patient gives at least 24 hours of notice.\nPatients may request an itemized bill, which is provided within 10 business days.\nFinancial assistance\nFinancial assistance is available when household income is below 250 percent of the\nfederal poverty level.\nRecords requests cost $0.25 per page after the first 25 pages."
+        },
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 1,
+          "score": 0.0176,
+          "excerpt": "Cedar and Pine Home Goods\nStore Operations Manual\nFlagship store: 18 King Street, Burlington, VT\nStore manager: Elena Vasquez\nManual date: February 2, 2026\nHours\nMonday to Saturday: 9:00 a.m. to 7:00 p.m.\nSunday: 10:00 a.m. to 5:00 p.m.\nThe store is closed on Thanksgiving Day and Christmas Day.\nReturns\nStandard returns are accepted within 45 days with a receipt.\nGift receipts allow exchange only for 60 days."
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "What is the flight time of the Atlas AR-7 inspection drone?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The sentence that answers the question is:\n\n\"Flight time: 42 minutes\"\n\nThis is a factual answer with page numbers, as it is directly stated in the excerpt.",
+      "retrieval_score": 0.3727,
+      "retrieved_files": [
+        "atlas_ar7_inspection_drone_spec.pdf",
+        "atlas_ar7_inspection_drone_spec.pdf",
+        "helios_warehouse_safety_handbook.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        2
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "42"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "a4346505ddbd",
+          "filename": "atlas_ar7_inspection_drone_spec.pdf",
+          "page_number": 1,
+          "score": 0.3727,
+          "excerpt": "Atlas Robotics\nAR-7 Inspection Drone Specification\nManufacturer location: Austin, TX\nDocument date: May 4, 2026\nAirframe and flight\nFlight time: 42 minutes\nMaximum range: 8.5 km\nWeight: 2.4 kg\nIngress protection: IP54\nMaximum wind resistance: 12 m/s\nObstacle avoidance: 6-direction\nEnvironment\nOperating temperature: -10 C to 45 C"
+        },
+        {
+          "document_id": "a4346505ddbd",
+          "filename": "atlas_ar7_inspection_drone_spec.pdf",
+          "page_number": 2,
+          "score": 0.054,
+          "excerpt": "Imaging and power\nCamera: 48 MP stills and 4K/60 video\nOnboard storage: microSD up to 512 GB\nBattery: 6S 12,000 mAh\nCharge time: 95 minutes\nCommercial terms\nList price: $4,850\nWarranty: 24 months\nCompatible software: Atlas FieldView 3.2 or later\nThis specification is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 2,
+          "score": 0.0226,
+          "excerpt": "Equipment and stacking\nForklift certification must be renewed every 24 months.\nThe maximum pallet stack height is 1.8 meters.\nDamaged pallets must be removed from service before the end of the shift.\nIncident reporting\nAny injury, spill, or near miss must be reported to the shift supervisor within 30\nminutes.\nThe lost-time injury target for 2026 is zero.\nFirst aid\nFirst aid kits are located at Aisles 3, 9, and 14."
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "question": "What is the list price of the AR-7 inspection drone?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The list price of the AR-7 inspection drone is $4,850. (Page 2 of the document excerpt)",
+      "retrieval_score": 0.2037,
+      "retrieved_files": [
+        "atlas_ar7_inspection_drone_spec.pdf",
+        "atlas_ar7_inspection_drone_spec.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        2
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "4,850"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "a4346505ddbd",
+          "filename": "atlas_ar7_inspection_drone_spec.pdf",
+          "page_number": 1,
+          "score": 0.2037,
+          "excerpt": "Atlas Robotics\nAR-7 Inspection Drone Specification\nManufacturer location: Austin, TX\nDocument date: May 4, 2026\nAirframe and flight\nFlight time: 42 minutes\nMaximum range: 8.5 km\nWeight: 2.4 kg\nIngress protection: IP54\nMaximum wind resistance: 12 m/s\nObstacle avoidance: 6-direction\nEnvironment\nOperating temperature: -10 C to 45 C"
+        },
+        {
+          "document_id": "a4346505ddbd",
+          "filename": "atlas_ar7_inspection_drone_spec.pdf",
+          "page_number": 2,
+          "score": 0.1232,
+          "excerpt": "Imaging and power\nCamera: 48 MP stills and 4K/60 video\nOnboard storage: microSD up to 512 GB\nBattery: 6S 12,000 mAh\nCharge time: 95 minutes\nCommercial terms\nList price: $4,850\nWarranty: 24 months\nCompatible software: Atlas FieldView 3.2 or later\nThis specification is a fictional demonstration document for DocuQuery AI."
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "question": "Which software version is compatible with the AR-7 drone?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The compatible software version for the AR-7 drone is Atlas FieldView 3.2 or later. (Page 2 of the Atlas Robotics AR-7 Inspection Drone Specification document)",
+      "retrieval_score": 0.1216,
+      "retrieved_files": [
+        "atlas_ar7_inspection_drone_spec.pdf",
+        "atlas_ar7_inspection_drone_spec.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "FieldView 3.2"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "a4346505ddbd",
+          "filename": "atlas_ar7_inspection_drone_spec.pdf",
+          "page_number": 1,
+          "score": 0.1216,
+          "excerpt": "Atlas Robotics\nAR-7 Inspection Drone Specification\nManufacturer location: Austin, TX\nDocument date: May 4, 2026\nAirframe and flight\nFlight time: 42 minutes\nMaximum range: 8.5 km\nWeight: 2.4 kg\nIngress protection: IP54\nMaximum wind resistance: 12 m/s\nObstacle avoidance: 6-direction\nEnvironment\nOperating temperature: -10 C to 45 C"
+        },
+        {
+          "document_id": "a4346505ddbd",
+          "filename": "atlas_ar7_inspection_drone_spec.pdf",
+          "page_number": 2,
+          "score": 0.0976,
+          "excerpt": "Imaging and power\nCamera: 48 MP stills and 4K/60 video\nOnboard storage: microSD up to 512 GB\nBattery: 6S 12,000 mAh\nCharge time: 95 minutes\nCommercial terms\nList price: $4,850\nWarranty: 24 months\nCompatible software: Atlas FieldView 3.2 or later\nThis specification is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.0305,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.0258,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "question": "What are the Sunday opening hours of the Cedar and Pine flagship store?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "The Cedar and Pine flagship store is open on Sundays from 10:00 a.m. to 5:00 p.m. (Page 1 of the Cedar and Pine Home Goods store operations manual).",
+      "retrieval_score": 0.3441,
+      "retrieved_files": [
+        "cedar_pine_store_operations_manual.pdf",
+        "cedar_pine_store_operations_manual.pdf",
+        "meridian_clinic_billing_policy.pdf",
+        "meridian_clinic_billing_policy.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "10:00",
+        "5:00"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 1,
+          "score": 0.3441,
+          "excerpt": "Cedar and Pine Home Goods\nStore Operations Manual\nFlagship store: 18 King Street, Burlington, VT\nStore manager: Elena Vasquez\nManual date: February 2, 2026\nHours\nMonday to Saturday: 9:00 a.m. to 7:00 p.m.\nSunday: 10:00 a.m. to 5:00 p.m.\nThe store is closed on Thanksgiving Day and Christmas Day.\nReturns\nStandard returns are accepted within 45 days with a receipt.\nGift receipts allow exchange only for 60 days."
+        },
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 2,
+          "score": 0.0619,
+          "excerpt": "Staff and cash handling\nEmployees receive a 30 percent discount after 90 days of employment.\nA cash drop is required when a drawer exceeds $400.\nInventory is counted on the last Sunday of each month.\nLoyalty program\nThe loyalty program is called Pine Circle.\nMembers earn 1 point per $1 spent.\nRedemption rate: 100 points equals $5.\nThis manual is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 3,
+          "score": 0.0393,
+          "excerpt": "Contact\nThe after-hours nurse line is (503) 555-0148.\nBilling questions can be directed to Hannah Cho through the clinic front desk.\nThis policy is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 2,
+          "score": 0.0245,
+          "excerpt": "Appointments and bills\nThe missed appointment fee is $35.\nThe fee is waived when the patient gives at least 24 hours of notice.\nPatients may request an itemized bill, which is provided within 10 business days.\nFinancial assistance\nFinancial assistance is available when household income is below 250 percent of the\nfederal poverty level.\nRecords requests cost $0.25 per page after the first 25 pages."
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "question": "What employee discount does Cedar and Pine offer, and when does it start?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "Employees receive a 30 percent discount after 90 days of employment.\n\nThe employee discount offered by Cedar and Pine is 30 percent, and it starts after 90 days of employment.",
+      "retrieval_score": 0.0912,
+      "retrieved_files": [
+        "cedar_pine_store_operations_manual.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "cedar_pine_store_operations_manual.pdf",
+        "meridian_clinic_billing_policy.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        2,
+        1
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "30",
+        "90"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 1,
+          "score": 0.0912,
+          "excerpt": "Cedar and Pine Home Goods\nStore Operations Manual\nFlagship store: 18 King Street, Burlington, VT\nStore manager: Elena Vasquez\nManual date: February 2, 2026\nHours\nMonday to Saturday: 9:00 a.m. to 7:00 p.m.\nSunday: 10:00 a.m. to 5:00 p.m.\nThe store is closed on Thanksgiving Day and Christmas Day.\nReturns\nStandard returns are accepted within 45 days with a receipt.\nGift receipts allow exchange only for 60 days."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 3,
+          "score": 0.0834,
+          "excerpt": "Outlook\nManagement issued Q4 2026 revenue guidance of $19.0 million to $19.6 million.\nThe company expects Insight Cloud renewals to remain the main growth driver.\nAudit\nThe independent auditor is Lang and Birch LLP.\nThis summary is an internal fictional briefing prepared for DocuQuery AI demonstrations.\nIt is not an official filing and does not describe a real company."
+        },
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 2,
+          "score": 0.0602,
+          "excerpt": "Staff and cash handling\nEmployees receive a 30 percent discount after 90 days of employment.\nA cash drop is required when a drawer exceeds $400.\nInventory is counted on the last Sunday of each month.\nLoyalty program\nThe loyalty program is called Pine Circle.\nMembers earn 1 point per $1 spent.\nRedemption rate: 100 points equals $5.\nThis manual is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 1,
+          "score": 0.0253,
+          "excerpt": "Meridian Community Clinic\nBilling and Insurance Policy\nClinic address: 215 Willow Avenue, Portland, OR\nBilling director: Hannah Cho\nPolicy date: January 15, 2026\nPayment terms\nPatient balances are due 30 days from the statement date.\nUninsured patients receive a 20 percent discount if the balance is paid within 14 days.\nCopays are collected at check-in.\nAccepted insurance\nThe clinic accepts Cascade Health, Pacific Blue, SummitCare, and Medicare.\nOut-of-state Medicaid is not accepted except for emergency treatment."
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "question": "How many Pine Circle points are needed to redeem $5?",
+      "answerable": true,
+      "abstained": false,
+      "reason": null,
+      "answer": "100 Pine Circle points are needed to redeem $5. (Page 2 of the Cedar Pine Store Operations Manual)",
+      "retrieval_score": 0.2129,
+      "retrieved_files": [
+        "cedar_pine_store_operations_manual.pdf",
+        "cedar_pine_store_operations_manual.pdf"
+      ],
+      "retrieved_pages": [
+        2,
+        1
+      ],
+      "page_hit": true,
+      "facts_found": [
+        "100"
+      ],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 2,
+          "score": 0.2129,
+          "excerpt": "Staff and cash handling\nEmployees receive a 30 percent discount after 90 days of employment.\nA cash drop is required when a drawer exceeds $400.\nInventory is counted on the last Sunday of each month.\nLoyalty program\nThe loyalty program is called Pine Circle.\nMembers earn 1 point per $1 spent.\nRedemption rate: 100 points equals $5.\nThis manual is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 1,
+          "score": 0.0351,
+          "excerpt": "Cedar and Pine Home Goods\nStore Operations Manual\nFlagship store: 18 King Street, Burlington, VT\nStore manager: Elena Vasquez\nManual date: February 2, 2026\nHours\nMonday to Saturday: 9:00 a.m. to 7:00 p.m.\nSunday: 10:00 a.m. to 5:00 p.m.\nThe store is closed on Thanksgiving Day and Christmas Day.\nReturns\nStandard returns are accepted within 45 days with a receipt.\nGift receipts allow exchange only for 60 days."
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "question": "What was Northwind Analytics Q1 2026 revenue?",
+      "answerable": false,
+      "abstained": true,
+      "reason": "missing_question_constraints",
+      "answer": "I cannot answer this from the uploaded documents. The retrieved pages do not contain enough supporting information.",
+      "retrieval_score": 0.4094,
+      "retrieved_files": [
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "page_hit": false,
+      "facts_found": [],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.4094,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.257,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 2,
+          "score": 0.1091,
+          "excerpt": "Operating results\nQ3 2026 operating expenses were $12.7 million.\nQ3 2026 net income was $3.2 million.\nCash and cash equivalents on September 30, 2026 were $27.6 million.\nCustomers\nThe largest customer in Q3 2026 was Harbor Freight Cooperative, which accounted for 11\npercent of quarterly revenue.\nNo other customer accounted for more than 7 percent of quarterly revenue.\nDividend\nThe board approved a cash dividend of $0.18 per share.\nThe dividend is payable on November 14, 2026 to shareholders of record on October 31,\n2026."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 3,
+          "score": 0.0913,
+          "excerpt": "Outlook\nManagement issued Q4 2026 revenue guidance of $19.0 million to $19.6 million.\nThe company expects Insight Cloud renewals to remain the main growth driver.\nAudit\nThe independent auditor is Lang and Birch LLP.\nThis summary is an internal fictional briefing prepared for DocuQuery AI demonstrations.\nIt is not an official filing and does not describe a real company."
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "question": "Who is the chief executive officer of Atlas Robotics?",
+      "answerable": false,
+      "abstained": true,
+      "reason": "model_abstained",
+      "answer": "I cannot answer this from the uploaded documents. The retrieved pages do not contain enough supporting information.",
+      "retrieval_score": 0.2934,
+      "retrieved_files": [
+        "northwind_q3_2026_financial_summary.pdf",
+        "atlas_ar7_inspection_drone_spec.pdf",
+        "atlas_ar7_inspection_drone_spec.pdf",
+        "helios_warehouse_safety_handbook.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "page_hit": false,
+      "facts_found": [],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.2934,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "a4346505ddbd",
+          "filename": "atlas_ar7_inspection_drone_spec.pdf",
+          "page_number": 1,
+          "score": 0.1157,
+          "excerpt": "Atlas Robotics\nAR-7 Inspection Drone Specification\nManufacturer location: Austin, TX\nDocument date: May 4, 2026\nAirframe and flight\nFlight time: 42 minutes\nMaximum range: 8.5 km\nWeight: 2.4 kg\nIngress protection: IP54\nMaximum wind resistance: 12 m/s\nObstacle avoidance: 6-direction\nEnvironment\nOperating temperature: -10 C to 45 C"
+        },
+        {
+          "document_id": "a4346505ddbd",
+          "filename": "atlas_ar7_inspection_drone_spec.pdf",
+          "page_number": 2,
+          "score": 0.0318,
+          "excerpt": "Imaging and power\nCamera: 48 MP stills and 4K/60 video\nOnboard storage: microSD up to 512 GB\nBattery: 6S 12,000 mAh\nCharge time: 95 minutes\nCommercial terms\nList price: $4,850\nWarranty: 24 months\nCompatible software: Atlas FieldView 3.2 or later\nThis specification is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 1,
+          "score": 0.0253,
+          "excerpt": "Helios Logistics\nWarehouse Safety Handbook\nEffective date: March 1, 2026\nFacility: Building C, 90 Dockside Road, Newark, NJ\nSafety officer: Marisol Vega\nPurpose\nThis handbook sets daily safety rules for warehouse associates, contractors, and\nvisitors at the Newark facility.\nRequired equipment\nAll floor staff must wear steel-toe boots and a high-visibility vest.\nGloves are required in cold storage.\nCold storage is maintained between -18 C and -22 C."
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "question": "Does Meridian Community Clinic offer dental implants?",
+      "answerable": false,
+      "abstained": true,
+      "reason": "model_abstained",
+      "answer": "I cannot answer this from the uploaded documents. The retrieved pages do not contain enough supporting information.",
+      "retrieval_score": 0.2414,
+      "retrieved_files": [
+        "meridian_clinic_billing_policy.pdf",
+        "meridian_clinic_billing_policy.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        3
+      ],
+      "page_hit": false,
+      "facts_found": [],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 1,
+          "score": 0.2414,
+          "excerpt": "Meridian Community Clinic\nBilling and Insurance Policy\nClinic address: 215 Willow Avenue, Portland, OR\nBilling director: Hannah Cho\nPolicy date: January 15, 2026\nPayment terms\nPatient balances are due 30 days from the statement date.\nUninsured patients receive a 20 percent discount if the balance is paid within 14 days.\nCopays are collected at check-in.\nAccepted insurance\nThe clinic accepts Cascade Health, Pacific Blue, SummitCare, and Medicare.\nOut-of-state Medicaid is not accepted except for emergency treatment."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 3,
+          "score": 0.0552,
+          "excerpt": "Contact\nThe after-hours nurse line is (503) 555-0148.\nBilling questions can be directed to Hannah Cho through the clinic front desk.\nThis policy is a fictional demonstration document for DocuQuery AI."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 3,
+          "score": 0.0476,
+          "excerpt": "Outlook\nManagement issued Q4 2026 revenue guidance of $19.0 million to $19.6 million.\nThe company expects Insight Cloud renewals to remain the main growth driver.\nAudit\nThe independent auditor is Lang and Birch LLP.\nThis summary is an internal fictional briefing prepared for DocuQuery AI demonstrations.\nIt is not an official filing and does not describe a real company."
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "question": "What was Helios Logistics annual revenue in 2025?",
+      "answerable": false,
+      "abstained": true,
+      "reason": "model_abstained",
+      "answer": "I cannot answer this from the uploaded documents. The retrieved pages do not contain enough supporting information.",
+      "retrieval_score": 0.2079,
+      "retrieved_files": [
+        "northwind_q3_2026_financial_summary.pdf",
+        "helios_warehouse_safety_handbook.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "northwind_q3_2026_financial_summary.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "page_hit": false,
+      "facts_found": [],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.2079,
+          "excerpt": "overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms. The company employed 214 people at the end of Q3 2026.\nRevenue highlights\nQ3 2026 revenue was $18.4 million.\nQ3 2025 revenue was $15.1 million.\nYear-over-year revenue growth was 21.9 percent.\nInsight Cloud produced 62 percent of Q3 2026 revenue.\nAdvisory Services produced 38 percent of Q3 2026 revenue."
+        },
+        {
+          "document_id": "053069cef7c6",
+          "filename": "helios_warehouse_safety_handbook.pdf",
+          "page_number": 1,
+          "score": 0.1172,
+          "excerpt": "Helios Logistics\nWarehouse Safety Handbook\nEffective date: March 1, 2026\nFacility: Building C, 90 Dockside Road, Newark, NJ\nSafety officer: Marisol Vega\nPurpose\nThis handbook sets daily safety rules for warehouse associates, contractors, and\nvisitors at the Newark facility.\nRequired equipment\nAll floor staff must wear steel-toe boots and a high-visibility vest.\nGloves are required in cold storage.\nCold storage is maintained between -18 C and -22 C."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 2,
+          "score": 0.0496,
+          "excerpt": "Operating results\nQ3 2026 operating expenses were $12.7 million.\nQ3 2026 net income was $3.2 million.\nCash and cash equivalents on September 30, 2026 were $27.6 million.\nCustomers\nThe largest customer in Q3 2026 was Harbor Freight Cooperative, which accounted for 11\npercent of quarterly revenue.\nNo other customer accounted for more than 7 percent of quarterly revenue.\nDividend\nThe board approved a cash dividend of $0.18 per share.\nThe dividend is payable on November 14, 2026 to shareholders of record on October 31,\n2026."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 3,
+          "score": 0.0331,
+          "excerpt": "Outlook\nManagement issued Q4 2026 revenue guidance of $19.0 million to $19.6 million.\nThe company expects Insight Cloud renewals to remain the main growth driver.\nAudit\nThe independent auditor is Lang and Birch LLP.\nThis summary is an internal fictional briefing prepared for DocuQuery AI demonstrations.\nIt is not an official filing and does not describe a real company."
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "question": "How many retail stores does Cedar and Pine operate nationwide?",
+      "answerable": false,
+      "abstained": true,
+      "reason": "model_abstained",
+      "answer": "I cannot answer this from the uploaded documents. The retrieved pages do not contain enough supporting information.",
+      "retrieval_score": 0.1289,
+      "retrieved_files": [
+        "cedar_pine_store_operations_manual.pdf",
+        "northwind_q3_2026_financial_summary.pdf",
+        "cedar_pine_store_operations_manual.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        2
+      ],
+      "page_hit": false,
+      "facts_found": [],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 1,
+          "score": 0.1289,
+          "excerpt": "Cedar and Pine Home Goods\nStore Operations Manual\nFlagship store: 18 King Street, Burlington, VT\nStore manager: Elena Vasquez\nManual date: February 2, 2026\nHours\nMonday to Saturday: 9:00 a.m. to 7:00 p.m.\nSunday: 10:00 a.m. to 5:00 p.m.\nThe store is closed on Thanksgiving Day and Christmas Day.\nReturns\nStandard returns are accepted within 45 days with a receipt.\nGift receipts allow exchange only for 60 days."
+        },
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 3,
+          "score": 0.059,
+          "excerpt": "Outlook\nManagement issued Q4 2026 revenue guidance of $19.0 million to $19.6 million.\nThe company expects Insight Cloud renewals to remain the main growth driver.\nAudit\nThe independent auditor is Lang and Birch LLP.\nThis summary is an internal fictional briefing prepared for DocuQuery AI demonstrations.\nIt is not an official filing and does not describe a real company."
+        },
+        {
+          "document_id": "a927851f188d",
+          "filename": "cedar_pine_store_operations_manual.pdf",
+          "page_number": 2,
+          "score": 0.0425,
+          "excerpt": "Staff and cash handling\nEmployees receive a 30 percent discount after 90 days of employment.\nA cash drop is required when a drawer exceeds $400.\nInventory is counted on the last Sunday of each month.\nLoyalty program\nThe loyalty program is called Pine Circle.\nMembers earn 1 point per $1 spent.\nRedemption rate: 100 points equals $5.\nThis manual is a fictional demonstration document for DocuQuery AI."
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "question": "What is the personal email address of Priya Raman?",
+      "answerable": false,
+      "abstained": true,
+      "reason": "missing_question_constraints",
+      "answer": "I cannot answer this from the uploaded documents. The retrieved pages do not contain enough supporting information.",
+      "retrieval_score": 0.1461,
+      "retrieved_files": [
+        "northwind_q3_2026_financial_summary.pdf",
+        "meridian_clinic_billing_policy.pdf"
+      ],
+      "retrieved_pages": [
+        1,
+        1
+      ],
+      "page_hit": false,
+      "facts_found": [],
+      "correct": true,
+      "sources": [
+        {
+          "document_id": "0606d8ba6643",
+          "filename": "northwind_q3_2026_financial_summary.pdf",
+          "page_number": 1,
+          "score": 0.1461,
+          "excerpt": "Northwind Analytics, Inc.\nQ3 2026 Financial Summary\nHeadquarters: 480 Market Street, Suite 1200, Seattle, WA\nReporting period: July 1, 2026 through September 30, 2026\nLeadership\nChief Executive Officer: Priya Raman\nChief Financial Officer: Daniel Okonkwo\nChief Operating Officer: Luis Herrera\nCompany overview\nNorthwind Analytics sells planning software and advisory services to mid-market\nretailers and logistics firms."
+        },
+        {
+          "document_id": "cf9df50ada7d",
+          "filename": "meridian_clinic_billing_policy.pdf",
+          "page_number": 1,
+          "score": 0.0463,
+          "excerpt": "Meridian Community Clinic\nBilling and Insurance Policy\nClinic address: 215 Willow Avenue, Portland, OR\nBilling director: Hannah Cho\nPolicy date: January 15, 2026\nPayment terms\nPatient balances are due 30 days from the statement date.\nUninsured patients receive a 20 percent discount if the balance is paid within 14 days.\nCopays are collected at check-in.\nAccepted insurance\nThe clinic accepts Cascade Health, Pacific Blue, SummitCare, and Medicare.\nOut-of-state Medicaid is not accepted except for emergency treatment."
+        }
+      ]
+    }
+  ]
+}

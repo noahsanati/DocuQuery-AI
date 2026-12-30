@@ -1,0 +1,194 @@
+[
+  {
+    "id": "q01",
+    "question": "What was Northwind Analytics Q3 2026 revenue?",
+    "answerable": true,
+    "expected_facts": ["18.4"],
+    "expected_filename": "northwind_q3_2026_financial_summary.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "id": "q02",
+    "question": "Who is the chief financial officer of Northwind Analytics?",
+    "answerable": true,
+    "expected_facts": ["Daniel Okonkwo"],
+    "expected_filename": "northwind_q3_2026_financial_summary.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "id": "q03",
+    "question": "What Q4 2026 revenue guidance did Northwind Analytics issue?",
+    "answerable": true,
+    "expected_facts": ["19.0", "19.6"],
+    "expected_filename": "northwind_q3_2026_financial_summary.pdf",
+    "expected_pages": [3]
+  },
+  {
+    "id": "q04",
+    "question": "What cash dividend did the Northwind Analytics board approve?",
+    "answerable": true,
+    "expected_facts": ["0.18"],
+    "expected_filename": "northwind_q3_2026_financial_summary.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "id": "q05",
+    "question": "How many people did Northwind Analytics employ at the end of Q3 2026?",
+    "answerable": true,
+    "expected_facts": ["214"],
+    "expected_filename": "northwind_q3_2026_financial_summary.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "id": "q06",
+    "question": "Where is the Helios Logistics warehouse facility located?",
+    "answerable": true,
+    "expected_facts": ["90 Dockside Road", "Newark"],
+    "expected_filename": "helios_warehouse_safety_handbook.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "id": "q07",
+    "question": "How often must forklift certification be renewed at Helios Logistics?",
+    "answerable": true,
+    "expected_facts": ["24"],
+    "expected_filename": "helios_warehouse_safety_handbook.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "id": "q08",
+    "question": "What is the maximum pallet stack height at Helios Logistics?",
+    "answerable": true,
+    "expected_facts": ["1.8"],
+    "expected_filename": "helios_warehouse_safety_handbook.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "id": "q09",
+    "question": "Who is the safety officer at the Helios Logistics Newark facility?",
+    "answerable": true,
+    "expected_facts": ["Marisol Vega"],
+    "expected_filename": "helios_warehouse_safety_handbook.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "id": "q10",
+    "question": "What is the missed appointment fee at Meridian Community Clinic?",
+    "answerable": true,
+    "expected_facts": ["35"],
+    "expected_filename": "meridian_clinic_billing_policy.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "id": "q11",
+    "question": "Which insurers does Meridian Community Clinic accept?",
+    "answerable": true,
+    "expected_facts": ["Cascade Health", "Pacific Blue", "SummitCare", "Medicare"],
+    "expected_filename": "meridian_clinic_billing_policy.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "id": "q12",
+    "question": "What is the after-hours nurse line for Meridian Community Clinic?",
+    "answerable": true,
+    "expected_facts": ["555-0148"],
+    "expected_filename": "meridian_clinic_billing_policy.pdf",
+    "expected_pages": [3]
+  },
+  {
+    "id": "q13",
+    "question": "What is the flight time of the Atlas AR-7 inspection drone?",
+    "answerable": true,
+    "expected_facts": ["42"],
+    "expected_filename": "atlas_ar7_inspection_drone_spec.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "id": "q14",
+    "question": "What is the list price of the AR-7 inspection drone?",
+    "answerable": true,
+    "expected_facts": ["4,850"],
+    "expected_filename": "atlas_ar7_inspection_drone_spec.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "id": "q15",
+    "question": "Which software version is compatible with the AR-7 drone?",
+    "answerable": true,
+    "expected_facts": ["FieldView 3.2"],
+    "expected_filename": "atlas_ar7_inspection_drone_spec.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "id": "q16",
+    "question": "What are the Sunday opening hours of the Cedar and Pine flagship store?",
+    "answerable": true,
+    "expected_facts": ["10:00", "5:00"],
+    "expected_filename": "cedar_pine_store_operations_manual.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "id": "q17",
+    "question": "What employee discount does Cedar and Pine offer, and when does it start?",
+    "answerable": true,
+    "expected_facts": ["30", "90"],
+    "expected_filename": "cedar_pine_store_operations_manual.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "id": "q18",
+    "question": "How many Pine Circle points are needed to redeem $5?",
+    "answerable": true,
+    "expected_facts": ["100"],
+    "expected_filename": "cedar_pine_store_operations_manual.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "id": "q19",
+    "question": "What was Northwind Analytics Q1 2026 revenue?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_filename": null,
+    "expected_pages": []
+  },
+  {
+    "id": "q20",
+    "question": "Who is the chief executive officer of Atlas Robotics?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_filename": null,
+    "expected_pages": []
+  },
+  {
+    "id": "q21",
+    "question": "Does Meridian Community Clinic offer dental implants?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_filename": null,
+    "expected_pages": []
+  },
+  {
+    "id": "q22",
+    "question": "What was Helios Logistics annual revenue in 2025?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_filename": null,
+    "expected_pages": []
+  },
+  {
+    "id": "q23",
+    "question": "How many retail stores does Cedar and Pine operate nationwide?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_filename": null,
+    "expected_pages": []
+  },
+  {
+    "id": "q24",
+    "question": "What is the personal email address of Priya Raman?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_filename": null,
+    "expected_pages": []
+  }
+]
